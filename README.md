@@ -4,10 +4,10 @@ PROFILE ASSETS
 Keep README.md and assets/ together at the root of phaeton-oq/phaeton-oq.
 
 assets/
-  banner.jpg       Optional header image. A wide crop around 3:1 works well.
-  featured.gif     Optional featured GIF, shown directly below the intro.
-  gallery-01.jpg   Optional first image, shown below the projects.
-  gallery-02.jpg   Optional second image, shown below the projects.
+  banner.jpg       Wide header image, above the title
+  featured.gif     GIF, between the intro and the projects
+  gallery-01.jpg   First image, after the projects
+  gallery-02.jpg   Second image, after the projects
 
 To add your media, upload files to assets/ and remove the comment markers
 around each slot you want to show. Update the alt text to describe your media.
@@ -20,13 +20,18 @@ If you use different filenames or extensions, edit the corresponding src paths.
 </p>
 -->
 
-<h1 align="center">🩷 phaeton-oq 🖤</h1>
+<p align="center">━━━╾ &nbsp; 🎀 &nbsp; ╼━━━</p>
 
-<p align="center">I’m learning backend development with Python and FastAPI.</p>
+<h1 align="center">Mirai!</h1>
 
 <p align="center">
-  <a href="https://t.me/cmd_phaeton_oq">Telegram</a> ·
-  <a href="https://github.com/phaeton-oq?tab=repositories">All repositories</a>
+  <strong>Learning backend development</strong><br>
+  <kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>PostgreSQL</kbd>
+</p>
+
+<p align="center">
+  <a href="https://t.me/cmd_phaeton_oq">Telegram</a> &nbsp;/&nbsp;
+  <a href="https://github.com/phaeton-oq?tab=repositories">Repositories</a>
 </p>
 
 <!-- GIF SLOT · Upload assets/featured.gif, update the alt text, then uncomment.
@@ -35,14 +40,34 @@ If you use different filenames or extensions, edit the corresponding src paths.
 </p>
 -->
 
-## Selected projects
+## Projects 🌸
 
-| Project | Description |
-| --- | --- |
-| [LOTTY](https://github.com/phaeton-oq/ab-platform-PROD-final-solution) | Backend for A/B experiments with feature flags, event tracking, and reporting. Built for the PROD 2026 finals. |
-| [AntiFraud API](https://github.com/phaeton-oq/Antifraude_service-prod-2026) | FastAPI and PostgreSQL service that checks transactions against configurable fraud rules. |
-| [The Herta Voice Assistant](https://github.com/phaeton-oq/The-Herta-voice-assistant) | Local voice assistant for Windows and Linux. |
-| [PandaBook](https://github.com/phaeton-oq/PandaBook) | Meal planner that works with the ingredients you have and your dietary goals. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/phaeton-oq/ab-platform-PROD-final-solution">LOTTY ↗</a></h3>
+      <p>Feature flags, event tracking, and reporting for A/B experiments.</p>
+      <kbd>PROD finals</kbd>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/phaeton-oq/Antifraude_service-prod-2026">AntiFraud API ↗</a></h3>
+      <p>Transaction screening with configurable fraud rules.</p>
+      <kbd>PROD qualifier</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/phaeton-oq/The-Herta-voice-assistant">The Herta Voice Assistant ↗</a></h3>
+      <p>A local voice assistant.</p>
+      <kbd>Windows</kbd> <kbd>Linux</kbd>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/phaeton-oq/PandaBook">PandaBook ↗</a></h3>
+      <p>Meal plans based on what you have in the fridge and your dietary goals.</p>
+      <kbd>FastAPI</kbd>
+    </td>
+  </tr>
+</table>
 
 <!-- IMAGE SLOT 1 · Upload assets/gallery-01.jpg, update the alt text, then uncomment.
 <p align="center">
@@ -56,5 +81,8 @@ If you use different filenames or extensions, edit the corresponding src paths.
 </p>
 -->
 
-Favorite developer · [@torikomi](https://github.com/torikomi)
+<p align="center">╾━━ &nbsp; 🎀 &nbsp; ━━╼</p>
 
+<p align="center">
+  Favorite developer &nbsp;·&nbsp; <a href="https://github.com/torikomi">@torikomi</a>
+</p>
