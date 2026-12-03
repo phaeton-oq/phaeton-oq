@@ -48,6 +48,16 @@ the card titles, colors, and descriptions live in the project SVGs.
   <img src="./assets/project-divider.svg" alt="" width="1000">
 </p>
 
+## The Herta Voice Assistant
+
+<p align="center">
+  <a href="https://github.com/phaeton-oq/The-Herta-voice-assistant"><img src="./assets/project-herta.svg" width="58%" alt="The Herta Voice Assistant · Local voice assistant for Windows and Linux"></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/marin-portrait.jpg">
+    <img src="./assets/marin-portrait.webp" alt="Marin points left at The Herta Voice Assistant card" width="26%">
+  </picture>
+</p>
+
 ## Projects
 
 <p align="center">
@@ -55,15 +65,10 @@ the card titles, colors, and descriptions live in the project SVGs.
   <a href="https://github.com/phaeton-oq/Antifraude_service-prod-2026"><img src="./assets/project-antifraud.svg" width="380" alt="AntiFraud API · Configurable transaction rules · PROD qualifier"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/phaeton-oq/The-Herta-voice-assistant"><img src="./assets/project-herta.svg" width="380" alt="The Herta Voice Assistant · Local voice assistant for Windows and Linux"></a>
   <a href="https://github.com/phaeton-oq/PandaBook"><img src="./assets/project-pandabook.svg" width="380" alt="PandaBook · Meal plans from your ingredients · FastAPI"></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/marin-portrait.jpg">
-    <img src="./assets/marin-portrait.webp" alt="Marin smiles with her eyes closed and points to the side" width="178">
-  </picture>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/marin-hair.jpg">
     <img src="./assets/marin-hair.webp" alt="Marin looks away and twirls a strand of hair" width="166">
