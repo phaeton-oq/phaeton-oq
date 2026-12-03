@@ -87,3 +87,10 @@ the card titles, colors, and descriptions live in the project SVGs.
 <p align="center">
   Favorite developer &nbsp;·&nbsp; <a href="https://github.com/torikomi">@torikomi</a>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/marin-favorite.jpg">
+    <img src="./assets/marin-favorite.webp" alt="Marin Kitagawa looks surprised" width="252">
+  </picture>
+</p>
