@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252" role="img" aria-labelledby="title">
+  <title id="title">Mirai! (@phaeton-oq)</title>
+  <defs>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="998" height="250" rx="18"/>
+    </clipPath>
+    <clipPath id="rose-panel">
+      <path d="M664 0H1000V252H545Z"/>
+    </clipPath>
+    <linearGradient id="rose" x2="1" y2="1">
+      <stop stop-color="#FFB7D4"/>
+      <stop offset=".54" stop-color="#F378A8"/>
+      <stop offset="1" stop-color="#D84983"/>
+    </linearGradient>
+    <linearGradient id="sheen">
+      <stop stop-color="#FFF8FC" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FFF8FC" stop-opacity=".54"/>
+      <stop offset="1" stop-color="#FFF8FC" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="halftone" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#391A2A" opacity=".34"/>
+    </pattern>
+  </defs>
+  <style>
+    .sheen { animation: sweep 6.4s cubic-bezier(.39,.12,.58,.9) infinite; }
+    .spark { animation: glow 6.4s ease-in-out infinite; }
+    @keyframes sweep {
+      0%, 10% { transform: translateX(0); }
+      55%, 100% { transform: translateX(670px); }
+    }
+    @keyframes glow {
+      0%, 18%, 72%, 100% { opacity: .46; }
+      43% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sheen, .spark { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="252" fill="#151019"/>
+    <path d="M0 0H636L523 252H0Z" fill="#1D1420"/>
+    <path d="M633 0H646L528 252H515Z" fill="#E370A0"/>
+    <path d="M653 0H657L538 252H534Z" fill="#62364D"/>
+    <g clip-path="url(#rose-panel)">
+      <rect x="536" width="464" height="252" fill="url(#rose)"/>
+      <path d="M885 0H1000V252H760Z" fill="url(#halftone)"/>
+      <path d="M927 0H1000V252H821Z" fill="#A82D65" opacity=".22"/>
+      <g fill="none" stroke="#351626" stroke-width="2">
+        <path d="M808 37L886 126L808 215L730 126Z"/>
+        <path d="M808 19L902 126L808 233L714 126Z" opacity=".46"/>
+        <path d="M692 126H724M893 126H925" opacity=".64"/>
+      </g>
+      <path d="M808 65C816 108 826 118 864 126C826 134 816 144 808 187C800 144 790 134 752 126C790 118 800 108 808 65Z" fill="#261523"/>
+      <path class="spark" d="M808 88C814 113 821 120 846 126C821 132 814 139 808 164C802 139 795 132 770 126C795 120 802 113 808 88Z" fill="#FFE3EF" opacity=".46"/>
+      <path class="sheen" d="M470 0H556L436 252H350Z" fill="url(#sheen)"/>
+    </g>
+    <path d="M51 83H92M100 83H112" stroke="#ED76A6" stroke-width="2"/>
+    <text x="50" y="62" fill="#F49BBD" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="24" letter-spacing="2">@phaeton-oq</text>
+    <text x="43" y="196" fill="#FFF2F8" font-family="Arial, Helvetica, sans-serif" font-size="124" font-weight="800" font-style="italic" letter-spacing="-6">Mirai!</text>
+  </g>
+  <rect x="1" y="1" width="998" height="250" rx="18" fill="none" stroke="#B45D83" stroke-width="2"/>
+</svg>

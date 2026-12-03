@@ -4,10 +4,12 @@ PROFILE ASSETS
 Keep README.md and assets/ together at the root of phaeton-oq/phaeton-oq.
 
 assets/
-  banner.jpg       Wide header image, above the title
-  featured.gif     GIF, between the intro and the projects
-  gallery-01.jpg   First image, after the projects
-  gallery-02.jpg   Second image, after the projects
+  profile-header.svg   Pink and black moving wordmark
+  project-divider.svg  Animated line between the intro and projects
+  banner.jpg           Your wide header image, above the wordmark
+  featured.gif         Your GIF, between the intro and the projects
+  gallery-01.jpg       Your first image, after the projects
+  gallery-02.jpg       Your second image, after the projects
 
 To add your media, upload files to assets/ and remove the comment markers
 around each slot you want to show. Update the alt text to describe your media.
@@ -20,9 +22,9 @@ If you use different filenames or extensions, edit the corresponding src paths.
 </p>
 -->
 
-<p align="center">━━━╾ &nbsp; 🎀 &nbsp; ╼━━━</p>
-
-<h1 align="center">Mirai!</h1>
+<h1 align="center">
+  <img src="./assets/profile-header.svg" alt="Mirai! · @phaeton-oq" width="1000">
+</h1>
 
 <p align="center">
   <strong>Learning backend development</strong><br>
@@ -40,13 +42,17 @@ If you use different filenames or extensions, edit the corresponding src paths.
 </p>
 -->
 
-## Projects 🌸
+<p align="center">
+  <img src="./assets/project-divider.svg" alt="" width="1000">
+</p>
+
+## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/phaeton-oq/ab-platform-PROD-final-solution">LOTTY ↗</a></h3>
-      <p>Feature flags, event tracking, and reporting for A/B experiments.</p>
+      <p>Feature flags and reporting for A/B experiments.</p>
       <kbd>PROD finals</kbd>
     </td>
     <td width="50%" valign="top">
@@ -63,7 +69,7 @@ If you use different filenames or extensions, edit the corresponding src paths.
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/phaeton-oq/PandaBook">PandaBook ↗</a></h3>
-      <p>Meal plans based on what you have in the fridge and your dietary goals.</p>
+      <p>Meal plans based on the ingredients you have.</p>
       <kbd>FastAPI</kbd>
     </td>
   </tr>
@@ -81,7 +87,7 @@ If you use different filenames or extensions, edit the corresponding src paths.
 </p>
 -->
 
-<p align="center">╾━━ &nbsp; 🎀 &nbsp; ━━╼</p>
+---
 
 <p align="center">
   Favorite developer &nbsp;·&nbsp; <a href="https://github.com/torikomi">@torikomi</a>
