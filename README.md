@@ -4,16 +4,17 @@ PROFILE ASSETS
 Keep README.md and assets/ together at the root of phaeton-oq/phaeton-oq.
 
 assets/
-  profile-header.svg   Pink and black moving wordmark
-  project-divider.svg  Animated line between the intro and projects
-  banner.jpg           Your wide header image, above the wordmark
-  featured.gif         Your GIF, between the intro and the projects
-  gallery-01.jpg       Your first image, after the projects
-  gallery-02.jpg       Your second image, after the projects
+  profile-header.svg     Pink and black moving wordmark
+  project-divider.svg    Animated section divider
+  project-*.svg          Editable animated project cards
+  marin-*.webp           Animated clips, with JPG stills for reduced motion
+  banner.jpg             Optional wide header image, above the wordmark
+  gallery-01.jpg         Optional additional image, after the clips
+  gallery-02.jpg         Optional additional image, after the clips
 
-To add your media, upload files to assets/ and remove the comment markers
-around each slot you want to show. Update the alt text to describe your media.
-If you use different filenames or extensions, edit the corresponding src paths.
+To add optional media, upload files to assets/ and uncomment the matching block.
+Update its alt text and src path to match. Project links live in this file and
+the card titles, colors, and descriptions live in the project SVGs.
 -->
 
 <!-- BANNER SLOT · Upload assets/banner.jpg, update the alt text, then uncomment.
@@ -36,11 +37,12 @@ If you use different filenames or extensions, edit the corresponding src paths.
   <a href="https://github.com/phaeton-oq?tab=repositories">Repositories</a>
 </p>
 
-<!-- GIF SLOT · Upload assets/featured.gif, update the alt text, then uncomment.
 <p align="center">
-  <img src="assets/featured.gif" alt="Describe your GIF" width="560">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/marin-feature.jpg">
+    <img src="./assets/marin-feature.webp" alt="Marin Kitagawa blushes and looks up" width="360">
+  </picture>
 </p>
--->
 
 <p align="center">
   <img src="./assets/project-divider.svg" alt="" width="1000">
@@ -48,32 +50,25 @@ If you use different filenames or extensions, edit the corresponding src paths.
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/phaeton-oq/ab-platform-PROD-final-solution">LOTTY ↗</a></h3>
-      <p>Feature flags and reporting for A/B experiments.</p>
-      <kbd>PROD finals</kbd>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/phaeton-oq/Antifraude_service-prod-2026">AntiFraud API ↗</a></h3>
-      <p>Transaction screening with configurable fraud rules.</p>
-      <kbd>PROD qualifier</kbd>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/phaeton-oq/The-Herta-voice-assistant">The Herta Voice Assistant ↗</a></h3>
-      <p>A local voice assistant.</p>
-      <kbd>Windows</kbd> <kbd>Linux</kbd>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/phaeton-oq/PandaBook">PandaBook ↗</a></h3>
-      <p>Meal plans based on the ingredients you have.</p>
-      <kbd>FastAPI</kbd>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/phaeton-oq/ab-platform-PROD-final-solution"><img src="./assets/project-lotty.svg" width="380" alt="LOTTY · Feature flags and A/B reports · PROD finals"></a>
+  <a href="https://github.com/phaeton-oq/Antifraude_service-prod-2026"><img src="./assets/project-antifraud.svg" width="380" alt="AntiFraud API · Configurable transaction rules · PROD qualifier"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/phaeton-oq/The-Herta-voice-assistant"><img src="./assets/project-herta.svg" width="380" alt="The Herta Voice Assistant · Local voice assistant for Windows and Linux"></a>
+  <a href="https://github.com/phaeton-oq/PandaBook"><img src="./assets/project-pandabook.svg" width="380" alt="PandaBook · Meal plans from your ingredients · FastAPI"></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/marin-portrait.jpg">
+    <img src="./assets/marin-portrait.webp" alt="Marin smiles with her eyes closed and points to the side" width="178">
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/marin-hair.jpg">
+    <img src="./assets/marin-hair.webp" alt="Marin looks away and twirls a strand of hair" width="166">
+  </picture>
+</p>
 
 <!-- IMAGE SLOT 1 · Upload assets/gallery-01.jpg, update the alt text, then uncomment.
 <p align="center">
